@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Votera Ballots View in Light Theme">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="cardGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <filter id="dockShadow" x="-10%" y="-20%" width="120%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#0F172A" flood-opacity="0.14"/>
+    </filter>
+    <style>
+      .sans { font-family: "Plus Jakarta Sans", "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1280" height="720" fill="#F5F6F8"/>
+
+  <!-- Sticky Navbar -->
+  <rect width="1280" height="64" fill="#FFFFFF"/>
+  <line x1="0" y1="64" x2="1280" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="80" y="39" class="sans" font-size="22" font-weight="800" fill="#0F172A" letter-spacing="-0.5">Votera</text>
+
+  <!-- Nav links -->
+  <text x="530" y="38" class="sans" font-size="14" font-weight="600" fill="#0F172A">Ballots</text>
+  <rect x="526" y="61" width="56" height="3" rx="1.5" fill="#1D4ED8"/>
+  <text x="622" y="38" class="sans" font-size="14" font-weight="500" fill="#64748B">Results</text>
+  <text x="710" y="38" class="sans" font-size="14" font-weight="500" fill="#64748B">Manage</text>
+
+  <!-- Theme toggle + Login -->
+  <rect x="1062" y="14" width="36" height="36" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <path d="M1082 25.5a6.5 6.5 0 1 0 5.5 10A7 7 0 0 1 1082 25.5z" fill="none" stroke="#475569" stroke-width="1.8" stroke-linejoin="round"/>
+  <rect x="1110" y="14" width="90" height="36" rx="8" fill="#0F172A"/>
+  <text x="1155" y="37" class="sans" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Log in</text>
+
+  <!-- Scroll Progress Bar -->
+  <rect x="0" y="64" width="420" height="2" fill="#1D4ED8" opacity="0.75"/>
+
+  <!-- Hero Section -->
+  <rect x="80" y="88" width="1120" height="196" rx="18" fill="url(#heroBg)"/>
+  <!-- Subtle architectural grid lines in hero -->
+  <g opacity="0.14" stroke="#FFFFFF" stroke-width="1">
+    <line x1="860" y1="88" x2="860" y2="284"/>
+    <line x1="940" y1="88" x2="940" y2="284"/>
+    <line x1="1020" y1="88" x2="1020" y2="284"/>
+    <line x1="1100" y1="88" x2="1100" y2="284"/>
+    <line x1="780" y1="140" x2="1200" y2="140"/>
+    <line x1="780" y1="205" x2="1200" y2="205"/>
+  </g>
+  <rect x="920" y="112" width="190" height="148" rx="12" fill="#3B82F6" opacity="0.18"/>
+  <rect x="110" y="118" width="136" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.14"/>
+  <text x="124" y="134" class="sans" font-size="12" font-weight="600" fill="#DBEAFE">Verified voter portal</text>
+  <text x="110" y="182" class="sans" font-size="38" font-weight="800" fill="#FFFFFF" letter-spacing="-0.8">Verified ballots. Built for trust.</text>
+  <text x="110" y="214" class="sans" font-size="16" font-weight="400" fill="#CBD5E1">Cast one verified ballot per election, track live tallies, and verify receipts anytime.</text>
+  <text x="110" y="254" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="126" y="254" class="sans" font-size="13" fill="#CBD5E1">Open elections</text>
+  <circle cx="238" cy="249" r="2" fill="#94A3B8"/>
+  <text x="252" y="254" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">104</text>
+  <text x="284" y="254" class="sans" font-size="13" fill="#CBD5E1">Verified votes recorded</text>
+  <circle cx="448" cy="249" r="2" fill="#94A3B8"/>
+  <text x="462" y="254" class="sans" font-size="13" fill="#93C5FD" font-weight="600">Citizenship verification enabled</text>
+
+  <!-- Search + Filter Strip -->
+  <rect x="80" y="308" width="320" height="40" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <circle cx="102" cy="328" r="6" fill="none" stroke="#94A3B8" stroke-width="1.8"/>
+  <line x1="106.5" y1="332.5" x2="111" y2="337" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="122" y="333" class="sans" font-size="13" fill="#94A3B8">Search elections or candidates...</text>
+
+  <!-- Filter Tabs -->
+  <text x="440" y="333" class="sans" font-size="13" font-weight="700" fill="#1D4ED8">All (3)</text>
+  <rect x="438" y="344" width="44" height="2" rx="1" fill="#1D4ED8"/>
+  <text x="506" y="333" class="sans" font-size="13" font-weight="500" fill="#64748B">Open (3)</text>
+  <text x="582" y="333" class="sans" font-size="13" font-weight="500" fill="#64748B">Closed (0)</text>
+  <text x="670" y="333" class="sans" font-size="13" font-weight="500" fill="#64748B">Voted (0)</text>
+
+  <!-- Active Ballot Header -->
+  <text x="80" y="392" class="sans" font-size="12" font-weight="700" fill="#1D4ED8" letter-spacing="0.8">CIVIC · CLOSES IN 14 DAYS</text>
+  <text x="80" y="422" class="sans" font-size="24" font-weight="700" fill="#0F172A" letter-spacing="-0.4">Metro Civic Planning Board Chair</text>
+  <text x="80" y="446" class="sans" font-size="14" fill="#64748B">Select the incoming chair to lead public transit electrification, pedestrian corridors, and open civic budgeting.</text>
+
+  <!-- Candidate Card 1 (Selected) -->
+  <g filter="url(#softShadow)">
+    <rect x="80" y="468" width="356" height="156" rx="16" fill="url(#cardGlow)" stroke="#1D4ED8" stroke-width="2"/>
+  </g>
+  <circle cx="122" cy="512" r="24" fill="#1D4ED8"/>
+  <circle cx="122" cy="512" r="28" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-dasharray="4 3" opacity="0.5"/>
+  <text x="122" y="518" class="sans" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">ER</text>
+  <text x="160" y="506" class="sans" font-size="16" font-weight="700" fill="#0F172A">Elena Rostova</text>
+  <text x="160" y="526" class="sans" font-size="12.5" font-weight="500" fill="#1D4ED8">Transit First Coalition</text>
+  <circle cx="408" cy="496" r="11" fill="#1D4ED8"/>
+  <path d="M403.5 496l3 3 6-6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="102" y="562" class="sans" font-size="12.5" fill="#475569">Expand dedicated bus rapid transit corridors by 40%,</text>
+  <text x="102" y="580" class="sans" font-size="12.5" fill="#475569">introduce capped daily fares, and publish monthly</text>
+  <text x="102" y="598" class="sans" font-size="12.5" fill="#475569">neighborhood budget audits online.</text>
+
+  <!-- Candidate Card 2 -->
+  <g filter="url(#softShadow)">
+    <rect x="462" y="468" width="356" height="156" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  </g>
+  <circle cx="504" cy="512" r="24" fill="#0F766E"/>
+  <text x="504" y="518" class="sans" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">MV</text>
+  <text x="542" y="506" class="sans" font-size="16" font-weight="700" fill="#0F172A">Marcus Vance</text>
+  <text x="542" y="526" class="sans" font-size="12.5" font-weight="500" fill="#0F766E">Modern Infrastructure Alliance</text>
+  <circle cx="790" cy="496" r="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="484" y="562" class="sans" font-size="12.5" fill="#475569">Prioritize bridge seismic retrofits, unified contactless</text>
+  <text x="484" y="580" class="sans" font-size="12.5" fill="#475569">rail ticketing, and electric charging hubs at every</text>
+  <text x="484" y="598" class="sans" font-size="12.5" fill="#475569">regional park-and-ride lot.</text>
+
+  <!-- Candidate Card 3 -->
+  <g filter="url(#softShadow)">
+    <rect x="844" y="468" width="356" height="156" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  </g>
+  <circle cx="886" cy="512" r="24" fill="#4338CA"/>
+  <text x="886" y="518" class="sans" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">SM</text>
+  <text x="924" y="506" class="sans" font-size="16" font-weight="700" fill="#0F172A">Sofia Mendoza</text>
+  <text x="924" y="526" class="sans" font-size="12.5" font-weight="500" fill="#4338CA">Green Neighborhoods Initiative</text>
+  <circle cx="1172" cy="496" r="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="866" y="562" class="sans" font-size="12.5" fill="#475569">Convert underused surface lots into shaded pocket</text>
+  <text x="866" y="580" class="sans" font-size="12.5" fill="#475569">parks, expand protected cycling lanes, and mandate</text>
+  <text x="866" y="598" class="sans" font-size="12.5" fill="#475569">net-zero energy for new civic buildings.</text>
+
+  <!-- Floating Ballot Dock -->
+  <g filter="url(#dockShadow)">
+    <rect x="330" y="644" width="620" height="56" rx="14" fill="#0F172A"/>
+  </g>
+  <circle cx="364" cy="672" r="15" fill="#1D4ED8"/>
+  <text x="364" y="677" class="sans" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">ER</text>
+  <text x="392" y="667" class="sans" font-size="11" fill="#94A3B8">Selected candidate</text>
+  <text x="392" y="684" class="sans" font-size="14" font-weight="600" fill="#FFFFFF">Elena Rostova · Transit First Coalition</text>
+  <rect x="780" y="654" width="156" height="36" rx="8" fill="#1D4ED8"/>
+  <text x="858" y="677" class="sans" font-size="13.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Cast ballot →</text>
+</svg>

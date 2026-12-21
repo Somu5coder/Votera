@@ -1,0 +1,6 @@
+{
+  "name": "Votera",
+  "description": "An animated online voting system with verified ballots, real-time tally visualizations, and election management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
